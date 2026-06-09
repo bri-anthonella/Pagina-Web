@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Futuro de las Redes Sociales</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">Social<span>Next</span></div>
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#tendencias">¿Qué hay de nuevo?</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container hero-text">
+                <h1>La Nueva Era de la Conexión Digital</h1>
+                <p>Las redes sociales están cambiando. Más allá de los "likes", entramos en la época de la privacidad, la IA y los entornos inmersivos.</p>
+                <a href="#tendencias" class="btn">Descubrir Tendencias</a>
+            </div>
+        </section>
+
+        <section id="tendencias" class="features container">
+            <h2 class="section-title">Lo Último en Redes Sociales</h2>
+            
+            <div class="grid">
+                <div class="card" data-trend="ia">
+                    <h3>Inteligencia Artificial Activa</h3>
+                    <p>Ya no solo recomiendan contenido; ahora crean feeds hiper-personalizados, generan respuestas automáticas inteligentes y actúan como compañeros virtuales en tiempo real.</p>
+                </div>
+
+                <div class="card" data-trend="descentralizacion">
+                    <h3>Redes Descentralizadas</h3>
+                    <p>El auge del Fediverso. Plataformas donde los usuarios son dueños de sus datos y de su identidad digital, sin depender de una sola gran corporación tecnológica.</p>
+                </div>
+
+                <div class="card" data-trend="comunidades">
+                    <h3>Microcomunidades Premium</h3>
+                    <p>Adiós a la masividad algorítmica. Los usuarios migran a espacios más pequeños, privados y basados en intereses ultra-específicos y canales de difusión directo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="interactive-panel container">
+            <div class="panel-box">
+                <h3>¿Quieres ver el impacto de estas tecnologías?</h3>
+                <p>Haz clic en el botón para simular cómo se transforma el contenido con las nuevas tendencias.</p>
+                <button id="magic-btn" class="btn-alt">Transformar Feed</button>
+                <div id="dynamic-message" class="hidden-msg"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <div class="container">
+            <p>&copy; 2026 SocialNext. Diseñado con elegancia y minimalismo.</p>
+        </div>
+    </footer>
+
+    <script src="scrpt.js"></script>
+</body>
+</html>
